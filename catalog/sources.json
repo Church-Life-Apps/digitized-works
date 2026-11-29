@@ -699,17 +699,117 @@
           "asset": "gill-nt3-{tag}.pdf"
         }
       ]
-    }
-  ],
-  "plannedWorks": [
+    },
     {
       "id": "barnes-notes-whole-bible",
       "author": "Albert Barnes",
       "title": "Barnes' Notes on the Bible",
-      "description": "Barnes' extensive explanatory notes on the Old and New Testaments.",
-      "sourceStatus": "Existing digital text found",
-      "projectStatus": "in-progress"
-    },
+      "shortTitle": "Barnes' Notes",
+      "description": "Barnes's explanatory and practical notes on the whole New Testament and on Job, Psalms, Isaiah and Daniel, from American printings of 1845 to 1869, in nineteen volumes.",
+      "originalPublication": "New York, 1845–1869",
+      "repository": "Church-Life-Apps/digitizing-barnes",
+      "status": "available",
+      "reviewStatus": "ready",
+      "documents": [
+        {
+          "id": "nt1",
+          "label": "New Testament I, Matthew and Mark",
+          "asset": "barnes-nt1-{tag}.pdf"
+        },
+        {
+          "id": "nt2",
+          "label": "New Testament II, Luke and John",
+          "asset": "barnes-nt2-{tag}.pdf"
+        },
+        {
+          "id": "nt3",
+          "label": "New Testament III, Acts",
+          "asset": "barnes-nt3-{tag}.pdf"
+        },
+        {
+          "id": "nt4",
+          "label": "New Testament IV, Romans",
+          "asset": "barnes-nt4-{tag}.pdf"
+        },
+        {
+          "id": "nt5",
+          "label": "New Testament V, 1 Corinthians",
+          "asset": "barnes-nt5-{tag}.pdf"
+        },
+        {
+          "id": "nt6",
+          "label": "New Testament VI, 2 Corinthians and Galatians",
+          "asset": "barnes-nt6-{tag}.pdf"
+        },
+        {
+          "id": "nt7",
+          "label": "New Testament VII, Ephesians, Philippians and Colossians",
+          "asset": "barnes-nt7-{tag}.pdf"
+        },
+        {
+          "id": "nt8",
+          "label": "New Testament VIII, Thessalonians to Philemon",
+          "asset": "barnes-nt8-{tag}.pdf"
+        },
+        {
+          "id": "nt9",
+          "label": "New Testament IX, Hebrews",
+          "asset": "barnes-nt9-{tag}.pdf"
+        },
+        {
+          "id": "nt10",
+          "label": "New Testament X, James to Jude",
+          "asset": "barnes-nt10-{tag}.pdf"
+        },
+        {
+          "id": "nt11",
+          "label": "New Testament XI, Revelation",
+          "asset": "barnes-nt11-{tag}.pdf"
+        },
+        {
+          "id": "ot1",
+          "label": "Job I",
+          "asset": "barnes-ot1-{tag}.pdf"
+        },
+        {
+          "id": "ot2",
+          "label": "Job II, with the New Translation",
+          "asset": "barnes-ot2-{tag}.pdf"
+        },
+        {
+          "id": "ot3",
+          "label": "Psalms I",
+          "asset": "barnes-ot3-{tag}.pdf"
+        },
+        {
+          "id": "ot4",
+          "label": "Psalms II",
+          "asset": "barnes-ot4-{tag}.pdf"
+        },
+        {
+          "id": "ot5",
+          "label": "Psalms III",
+          "asset": "barnes-ot5-{tag}.pdf"
+        },
+        {
+          "id": "ot6",
+          "label": "Isaiah I",
+          "asset": "barnes-ot6-{tag}.pdf"
+        },
+        {
+          "id": "ot7",
+          "label": "Isaiah II",
+          "asset": "barnes-ot7-{tag}.pdf"
+        },
+        {
+          "id": "ot8",
+          "label": "Daniel",
+          "asset": "barnes-ot8-{tag}.pdf"
+        }
+      ]
+    }
+  ],
+  "plannedWorks": [
     {
       "id": "mackintosh-notes-pentateuch",
       "author": "Charles H. Mackintosh",
