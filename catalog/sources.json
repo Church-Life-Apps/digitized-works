@@ -807,17 +807,52 @@
           "asset": "barnes-ot8-{tag}.pdf"
         }
       ]
-    }
-  ],
-  "plannedWorks": [
+    },
     {
       "id": "mackintosh-notes-pentateuch",
       "author": "Charles H. Mackintosh",
       "title": "Notes on the Pentateuch",
-      "description": "A six-volume exposition of the five books of Moses.",
-      "sourceStatus": "Existing digital text found",
-      "projectStatus": "in-progress"
-    },
+      "shortTitle": "Notes on the Pentateuch",
+      "description": "C. H. M.'s devotional exposition of the five books of Moses, from printings of 1880 to about 1905, in six volumes.",
+      "originalPublication": "New York, 1880–c. 1905",
+      "repository": "Church-Life-Apps/digitizing-mackintosh",
+      "status": "available",
+      "reviewStatus": "ready",
+      "documents": [
+        {
+          "id": "genesis",
+          "label": "Genesis",
+          "asset": "mackintosh-notes-pentateuch-genesis-{tag}.pdf"
+        },
+        {
+          "id": "exodus",
+          "label": "Exodus",
+          "asset": "mackintosh-notes-pentateuch-exodus-{tag}.pdf"
+        },
+        {
+          "id": "leviticus",
+          "label": "Leviticus",
+          "asset": "mackintosh-notes-pentateuch-leviticus-{tag}.pdf"
+        },
+        {
+          "id": "numbers",
+          "label": "Numbers",
+          "asset": "mackintosh-notes-pentateuch-numbers-{tag}.pdf"
+        },
+        {
+          "id": "deuteronomy-1",
+          "label": "Deuteronomy I",
+          "asset": "mackintosh-notes-pentateuch-deuteronomy-1-{tag}.pdf"
+        },
+        {
+          "id": "deuteronomy-2",
+          "label": "Deuteronomy II",
+          "asset": "mackintosh-notes-pentateuch-deuteronomy-2-{tag}.pdf"
+        }
+      ]
+    }
+  ],
+  "plannedWorks": [
     {
       "id": "scofield-reference-notes",
       "author": "C. I. Scofield",
