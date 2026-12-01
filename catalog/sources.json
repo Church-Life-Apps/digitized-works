@@ -850,17 +850,27 @@
           "asset": "mackintosh-notes-pentateuch-deuteronomy-2-{tag}.pdf"
         }
       ]
-    }
-  ],
-  "plannedWorks": [
+    },
     {
       "id": "scofield-reference-notes",
       "author": "C. I. Scofield",
       "title": "Scofield Reference Notes",
-      "description": "The explanatory notes from the original 1909 and 1917 Scofield Reference Bible.",
-      "sourceStatus": "Existing digital text found",
-      "projectStatus": "in-progress"
-    },
+      "shortTitle": "Scofield Reference Notes",
+      "description": "Scofield's introductions, headings, dates and explanatory notes from the 1917 Scofield Reference Bible, arranged by book, chapter and verse.",
+      "originalPublication": "New York, Oxford University Press, 1917",
+      "repository": "Church-Life-Apps/digitizing-scofield",
+      "status": "available",
+      "reviewStatus": "ready",
+      "documents": [
+        {
+          "id": "complete",
+          "label": "Complete work",
+          "asset": "scofield-reference-notes-{tag}.pdf"
+        }
+      ]
+    }
+  ],
+  "plannedWorks": [
     {
       "id": "calvin-commentaries",
       "author": "John Calvin",
