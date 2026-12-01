@@ -858,7 +858,8 @@
       "author": "C. I. Scofield",
       "title": "Scofield Reference Notes",
       "description": "The explanatory notes from the original 1909 and 1917 Scofield Reference Bible.",
-      "sourceStatus": "Existing digital text found"
+      "sourceStatus": "Existing digital text found",
+      "projectStatus": "in-progress"
     },
     {
       "id": "calvin-commentaries",
