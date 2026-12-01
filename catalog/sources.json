@@ -876,7 +876,8 @@
       "author": "John Calvin",
       "title": "Calvin's Commentaries",
       "description": "Calvin's commentaries on most books of the Bible. We will cover every commentary except Genesis and Daniel, which Banner of Truth still sells.",
-      "sourceStatus": "Existing digital text found"
+      "sourceStatus": "Existing digital text found",
+      "projectStatus": "in-progress"
     },
     {
       "id": "kelly-major-works-commentary",
