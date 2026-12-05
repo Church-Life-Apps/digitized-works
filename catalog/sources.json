@@ -1090,18 +1090,12 @@
   ],
   "plannedWorks": [
     {
-      "id": "kelly-major-works-commentary",
-      "author": "William Kelly",
-      "title": "Bible Commentaries",
-      "description": "Kelly's expositions of books of the Bible. We will cover only the titles no publisher currently sells, such as Isaiah, Ezekiel, the Minor Prophets, Acts, Romans and Galatians.",
-      "sourceStatus": "Existing digital text found"
-    },
-    {
       "id": "govett-revelation",
       "author": "Robert Govett",
       "title": "The Apocalypse Expounded by Scripture",
       "description": "A verse-by-verse exposition of the book of Revelation.",
-      "sourceStatus": "Existing digital text found"
+      "sourceStatus": "Existing digital text found",
+      "projectStatus": "in-progress"
     }
   ],
   "skippedWorks": [
@@ -1168,6 +1162,14 @@
       "description": "An examination of paired and seemingly contrasting truths in Scripture.",
       "skipReason": "The only scan we could find is a 2003 Schoettle reprint, and no copy of the original 1892 printing has been scanned.",
       "skippedAt": "2026-11-12"
+    },
+    {
+      "id": "kelly-major-works-commentary",
+      "author": "William Kelly",
+      "title": "Bible Commentaries",
+      "description": "Kelly's expositions of books of the Bible.",
+      "skipReason": "Bible Truth Publishers still sells new editions of every Kelly commentary we planned to cover, including Isaiah, Ezekiel, Daniel, the Minor Prophets, Acts, Romans and James.",
+      "skippedAt": "2026-12-05"
     }
   ]
 }
