@@ -868,17 +868,227 @@
           "asset": "scofield-reference-notes-{tag}.pdf"
         }
       ]
-    }
-  ],
-  "plannedWorks": [
+    },
     {
       "id": "calvin-commentaries",
       "author": "John Calvin",
       "title": "Calvin's Commentaries",
-      "description": "Calvin's commentaries on most books of the Bible. We will cover every commentary except Genesis and Daniel, which Banner of Truth still sells.",
-      "sourceStatus": "Existing digital text found",
-      "projectStatus": "in-progress"
-    },
+      "shortTitle": "Calvin's Commentaries",
+      "description": "Calvin's commentaries in the Calvin Translation Society translation, with the English and Latin Scripture text side by side, in forty-one volumes covering every book of the series except Genesis and Daniel.",
+      "originalPublication": "Edinburgh, Calvin Translation Society, 1844–1856",
+      "repository": "Church-Life-Apps/digitizing-calvin",
+      "status": "available",
+      "reviewStatus": "ready",
+      "documents": [
+        {
+          "id": "mos1",
+          "label": "Harmony of the Four Last Books of Moses, vol. 1",
+          "asset": "calvin-commentaries-mos1-{tag}.pdf"
+        },
+        {
+          "id": "mos2",
+          "label": "Harmony of the Four Last Books of Moses, vol. 2",
+          "asset": "calvin-commentaries-mos2-{tag}.pdf"
+        },
+        {
+          "id": "mos3",
+          "label": "Harmony of the Four Last Books of Moses, vol. 3",
+          "asset": "calvin-commentaries-mos3-{tag}.pdf"
+        },
+        {
+          "id": "mos4",
+          "label": "Harmony of the Four Last Books of Moses, vol. 4",
+          "asset": "calvin-commentaries-mos4-{tag}.pdf"
+        },
+        {
+          "id": "jos",
+          "label": "Joshua",
+          "asset": "calvin-commentaries-jos-{tag}.pdf"
+        },
+        {
+          "id": "psa1",
+          "label": "Psalms, vol. 1",
+          "asset": "calvin-commentaries-psa1-{tag}.pdf"
+        },
+        {
+          "id": "psa2",
+          "label": "Psalms, vol. 2",
+          "asset": "calvin-commentaries-psa2-{tag}.pdf"
+        },
+        {
+          "id": "psa3",
+          "label": "Psalms, vol. 3",
+          "asset": "calvin-commentaries-psa3-{tag}.pdf"
+        },
+        {
+          "id": "psa4",
+          "label": "Psalms, vol. 4",
+          "asset": "calvin-commentaries-psa4-{tag}.pdf"
+        },
+        {
+          "id": "psa5",
+          "label": "Psalms, vol. 5",
+          "asset": "calvin-commentaries-psa5-{tag}.pdf"
+        },
+        {
+          "id": "isa1",
+          "label": "Isaiah, vol. 1",
+          "asset": "calvin-commentaries-isa1-{tag}.pdf"
+        },
+        {
+          "id": "isa2",
+          "label": "Isaiah, vol. 2",
+          "asset": "calvin-commentaries-isa2-{tag}.pdf"
+        },
+        {
+          "id": "isa3",
+          "label": "Isaiah, vol. 3",
+          "asset": "calvin-commentaries-isa3-{tag}.pdf"
+        },
+        {
+          "id": "isa4",
+          "label": "Isaiah, vol. 4",
+          "asset": "calvin-commentaries-isa4-{tag}.pdf"
+        },
+        {
+          "id": "jer1",
+          "label": "Jeremiah and Lamentations, vol. 1",
+          "asset": "calvin-commentaries-jer1-{tag}.pdf"
+        },
+        {
+          "id": "jer2",
+          "label": "Jeremiah and Lamentations, vol. 2",
+          "asset": "calvin-commentaries-jer2-{tag}.pdf"
+        },
+        {
+          "id": "jer3",
+          "label": "Jeremiah and Lamentations, vol. 3",
+          "asset": "calvin-commentaries-jer3-{tag}.pdf"
+        },
+        {
+          "id": "jer4",
+          "label": "Jeremiah and Lamentations, vol. 4",
+          "asset": "calvin-commentaries-jer4-{tag}.pdf"
+        },
+        {
+          "id": "jer5",
+          "label": "Jeremiah and Lamentations, vol. 5",
+          "asset": "calvin-commentaries-jer5-{tag}.pdf"
+        },
+        {
+          "id": "eze1",
+          "label": "Ezekiel, vol. 1",
+          "asset": "calvin-commentaries-eze1-{tag}.pdf"
+        },
+        {
+          "id": "eze2",
+          "label": "Ezekiel, vol. 2",
+          "asset": "calvin-commentaries-eze2-{tag}.pdf"
+        },
+        {
+          "id": "min1",
+          "label": "Twelve Minor Prophets, vol. 1",
+          "asset": "calvin-commentaries-min1-{tag}.pdf"
+        },
+        {
+          "id": "min2",
+          "label": "Twelve Minor Prophets, vol. 2",
+          "asset": "calvin-commentaries-min2-{tag}.pdf"
+        },
+        {
+          "id": "min3",
+          "label": "Twelve Minor Prophets, vol. 3",
+          "asset": "calvin-commentaries-min3-{tag}.pdf"
+        },
+        {
+          "id": "min4",
+          "label": "Twelve Minor Prophets, vol. 4",
+          "asset": "calvin-commentaries-min4-{tag}.pdf"
+        },
+        {
+          "id": "min5",
+          "label": "Twelve Minor Prophets, vol. 5",
+          "asset": "calvin-commentaries-min5-{tag}.pdf"
+        },
+        {
+          "id": "har1",
+          "label": "Harmony of the Evangelists, vol. 1",
+          "asset": "calvin-commentaries-har1-{tag}.pdf"
+        },
+        {
+          "id": "har2",
+          "label": "Harmony of the Evangelists, vol. 2",
+          "asset": "calvin-commentaries-har2-{tag}.pdf"
+        },
+        {
+          "id": "har3",
+          "label": "Harmony of the Evangelists, vol. 3",
+          "asset": "calvin-commentaries-har3-{tag}.pdf"
+        },
+        {
+          "id": "joh1",
+          "label": "John, vol. 1",
+          "asset": "calvin-commentaries-joh1-{tag}.pdf"
+        },
+        {
+          "id": "joh2",
+          "label": "John, vol. 2",
+          "asset": "calvin-commentaries-joh2-{tag}.pdf"
+        },
+        {
+          "id": "act1",
+          "label": "Acts, vol. 1",
+          "asset": "calvin-commentaries-act1-{tag}.pdf"
+        },
+        {
+          "id": "act2",
+          "label": "Acts, vol. 2",
+          "asset": "calvin-commentaries-act2-{tag}.pdf"
+        },
+        {
+          "id": "rom",
+          "label": "Romans",
+          "asset": "calvin-commentaries-rom-{tag}.pdf"
+        },
+        {
+          "id": "cor1",
+          "label": "Corinthians, vol. 1",
+          "asset": "calvin-commentaries-cor1-{tag}.pdf"
+        },
+        {
+          "id": "cor2",
+          "label": "Corinthians, vol. 2",
+          "asset": "calvin-commentaries-cor2-{tag}.pdf"
+        },
+        {
+          "id": "gal",
+          "label": "Galatians and Ephesians",
+          "asset": "calvin-commentaries-gal-{tag}.pdf"
+        },
+        {
+          "id": "phi",
+          "label": "Philippians, Colossians and Thessalonians",
+          "asset": "calvin-commentaries-phi-{tag}.pdf"
+        },
+        {
+          "id": "tim",
+          "label": "Timothy, Titus and Philemon",
+          "asset": "calvin-commentaries-tim-{tag}.pdf"
+        },
+        {
+          "id": "heb",
+          "label": "Hebrews",
+          "asset": "calvin-commentaries-heb-{tag}.pdf"
+        },
+        {
+          "id": "cat",
+          "label": "Catholic Epistles",
+          "asset": "calvin-commentaries-cat-{tag}.pdf"
+        }
+      ]
+    }
+  ],
+  "plannedWorks": [
     {
       "id": "kelly-major-works-commentary",
       "author": "William Kelly",
