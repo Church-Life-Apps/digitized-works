@@ -1086,18 +1086,27 @@
           "asset": "calvin-commentaries-cat-{tag}.pdf"
         }
       ]
-    }
-  ],
-  "plannedWorks": [
+    },
     {
       "id": "govett-revelation",
       "author": "Robert Govett",
       "title": "The Apocalypse Expounded by Scripture",
-      "description": "A verse-by-verse exposition of the book of Revelation.",
-      "sourceStatus": "Existing digital text found",
-      "projectStatus": "in-progress"
+      "shortTitle": "The Apocalypse Expounded",
+      "description": "Govett's verse-by-verse exposition of the book of Revelation, interpreting it by Scripture, from the 1920 one-volume edition abridged from his four volumes of 1864.",
+      "originalPublication": "London, Chas. J. Thynne, 1920",
+      "repository": "Church-Life-Apps/digitizing-govett-apocalypse-expounded",
+      "status": "available",
+      "reviewStatus": "ready",
+      "documents": [
+        {
+          "id": "complete",
+          "label": "Complete work",
+          "asset": "govett-apocalypse-expounded-{tag}.pdf"
+        }
+      ]
     }
   ],
+  "plannedWorks": [],
   "skippedWorks": [
     {
       "id": "simpson-names-of-jesus",
